@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamal Gurjar | AI/ML Engineer and Software Developer</title>
+<meta name="description" content="Portfolio of Kamal, B.Tech AI & ML graduate building machine learning and data analytics projects in Python.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c1b1f; --surface:#132a30; --line:#24434b;
+  --text:#e8f0ee; --muted:#93acac; --accent:#f2b544;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+header.top strong{font:700 1.15rem var(--head)}
+nav a{margin-left:1.5rem;color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:5rem 0 4.5rem}
+h1{font:700 clamp(2.2rem,5vw,3.6rem)/1.08 var(--head);margin:0 0 1.25rem;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:34rem;margin:0 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.3rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-weight:500}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#1a1405}
+.btn.primary:hover{background:#f6c566}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.25rem 1.25rem .75rem}
+.chart svg{width:100%;height:auto;display:block}
+.chart figcaption{color:var(--muted);font-size:.85rem;margin-top:.5rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font:700 1.7rem var(--head);margin:0 0 1.75rem;letter-spacing:-.01em}
+.about p{max-width:42rem;margin:0 0 1rem}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+article{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.6rem}
+article h3{font:700 1.3rem var(--head);margin:0 0 .75rem}
+article p{margin:0 0 .9rem;color:var(--text)}
+article .meta{color:var(--muted);font-size:.9rem;margin:-.4rem 0 .9rem}
+article .stack{color:var(--muted);font-size:.9rem;margin-bottom:1rem}
+article dl{margin:0 0 1rem}
+article dt{color:var(--accent);font-weight:500;font-size:.9rem}
+article dd{margin:0 0 .6rem;color:var(--muted)}
+.stack{color:var(--muted);font-size:.9rem;margin-bottom:1rem}
+.links a{margin-right:1.25rem;color:var(--accent);text-underline-offset:3px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem}
+.skills h3{font:700 1rem var(--head);margin:0 0 .4rem}
+.skills p{margin:0;color:var(--muted)}
+.exp{max-width:42rem}
+.exp h3{font:700 1.15rem var(--head);margin:0}
+.exp .meta{color:var(--muted);font-size:.9rem;margin:.15rem 0 .75rem}
+.exp ul{margin:0;padding-left:1.2rem}
+.exp li{margin-bottom:.4rem}
+.contact p{max-width:36rem;color:var(--muted);margin:0 0 1.25rem}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding:3rem 0}
+  .proj{grid-template-columns:1fr}
+  nav a{margin-left:1rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Kamal Gurjar</strong>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>I build machine learning systems that turn raw data into decisions.</h1>
+        <p>B.Tech student in AI &amp; Machine Learning. I build fraud detection, recommendation, forecasting, and security classification systems in Python, and I'm looking for AI/ML Engineer and Software Developer roles.</p>
+        <div class="btns">
+          <a class="btn primary" href="resume.pdf">Download resume</a>
+          <a class="btn" href="https://github.com/kamal1-hub">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/kamalgurjar">LinkedIn</a>
+        </div>
+      </div>
+      <figure class="chart" style="margin:0">
+        <svg viewBox="0 0 320 170" role="img" aria-label="Line chart: past sales in white, forecast continuing upward as a dashed amber line with a shaded range">
+          <g stroke="#24434b" stroke-width="1">
+            <line x1="10" y1="140" x2="310" y2="140"/><line x1="10" y1="100" x2="310" y2="100"/><line x1="10" y1="60" x2="310" y2="60"/><line x1="10" y1="20" x2="310" y2="20"/>
+          </g>
+          <line x1="190" y1="10" x2="190" y2="150" stroke="#93acac" stroke-dasharray="2 4"/>
+          <path d="M190 88 L250 62 L310 34 L310 80 L250 86 L190 92 Z" fill="#f2b544" opacity=".16"/>
+          <polyline fill="none" stroke="#e8f0ee" stroke-width="2.5" stroke-linejoin="round" points="10,122 35,108 60,116 85,96 110,104 135,86 160,94 190,90"/>
+          <polyline fill="none" stroke="#f2b544" stroke-width="2.5" stroke-dasharray="6 5" points="190,90 220,78 250,74 280,56 310,57"/>
+          <text x="14" y="162" fill="#93acac" font-size="11" font-family="sans-serif">History</text>
+          <text x="196" y="162" fill="#93acac" font-size="11" font-family="sans-serif">Forecast</text>
+        </svg>
+        <figcaption>Demand forecasting is the kind of problem I like most: past data in, a defensible number out.</figcaption>
+      </figure>
+    </div>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>I'm completing a B.Tech in Computer Science &amp; Engineering (AI &amp; ML) at Dronacharya College of Engineering, Gurgaon (2022 to 2026). I'm strongest in Python, data structures and algorithms, and building data-driven applications from raw data to a working system.</p>
+      <p>I was a Software Trainee at DRDO (SSPL), writing Python and MATLAB for research data analysis. I captained my college volleyball team and volunteer with NSS, which taught me to work with people under pressure.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="proj">
+        <article>
+          <h3>Fraud and anomaly detection framework</h3>
+          <p class="meta">Aug 2025 to Oct 2025</p>
+          <dl>
+            <dt>Problem</dt><dd>Spotting high-risk users whose behavior differs from normal activity, without labeled fraud examples.</dd>
+            <dt>Approach</dt><dd>Built a multi-layered Python system combining Isolation Forest and K-Means clustering, fed by 20+ engineered behavioral features.</dd>
+            <dt>Result</dt><dd>Flags anomalous and high-risk users, with better detection accuracy after the feature work.</dd>
+          </dl>
+          <p class="stack">Python, Isolation Forest, K-Means, pandas, scikit-learn</p>
+          <p class="links"><a href="https://github.com/kamal1-hub">Code on GitHub</a></p>
+        </article>
+        <article>
+          <h3>End-to-end recommendation system</h3>
+          <p class="meta">Apr 2024 to May 2025</p>
+          <dl>
+            <dt>Problem</dt><dd>Showing each user items they are likely to engage with.</dd>
+            <dt>Approach</dt><dd>Built and deployed a recommendation engine using Matrix Factorization and KNN, improved through iterative testing.</dd>
+            <dt>Result</dt><dd>20% higher user engagement than baseline approaches.</dd>
+          </dl>
+          <p class="stack">Python, Matrix Factorization, KNN, NumPy, pandas</p>
+          <p class="links"><a href="https://github.com/kamal1-hub">Code on GitHub</a></p>
+        </article>
+        <article>
+          <h3>RetailIQ: sales analytics and demand forecasting</h3>
+          <dl>
+            <dt>Problem</dt><dd>Retail teams need to see what is selling and plan stock for what will sell next.</dd>
+            <dt>Approach</dt><dd>Explored sales data, built analytics views, and trained forecasting models to predict demand.</dd>
+            <dt>Result</dt><dd>A working path from raw sales records to demand forecasts. <!-- Add forecast error (MAPE/RMSE) here --></dd>
+          </dl>
+          <p class="stack">Python, pandas, scikit-learn, Streamlit</p>
+          <p class="links"><a href="https://github.com/kamal1-hub">Code on GitHub</a></p>
+        </article>
+        <article>
+          <h3>Static malware detection with PE header analysis</h3>
+          <dl>
+            <dt>Problem</dt><dd>Finding malicious Windows executables without running them.</dd>
+            <dt>Approach</dt><dd>Extracted features from PE headers and classified files as malicious or benign with K-Nearest Neighbors.</dd>
+            <dt>Result</dt><dd>A static classifier that flags suspicious files from header data alone. <!-- Add accuracy / precision / recall here --></dd>
+          </dl>
+          <p class="stack">Python, scikit-learn, pefile, KNN</p>
+          <p class="links"><a href="https://github.com/kamal1-hub">Code on GitHub</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Language</h3><p>Python</p></div>
+        <div><h3>Libraries</h3><p>NumPy, pandas, scikit-learn, TensorFlow</p></div>
+        <div><h3>Computer science</h3><p>Data structures and algorithms, OOP, DBMS and SQL, operating systems</p></div>
+        <div><h3>Machine learning</h3><p>Model evaluation, feature engineering, recommendation systems, anomaly detection</p></div>
+        <div><h3>Tools</h3><p>Git and GitHub, Jupyter Notebook, MATLAB, VS Code</p></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience and education</h2>
+      <div class="exp">
+        <h3>Software Trainee, DRDO (SSPL)</h3>
+        <p class="meta">Jun 2025 to Jul 2025</p>
+        <ul>
+          <li>Worked with DRDO scientists on research projects, writing Python and MATLAB code for data analysis and technical problem-solving.</li>
+          <li>Helped analyze experimental datasets and tackle real-world engineering challenges.</li>
+        </ul>
+      </div>
+      <div class="exp" style="margin-top:2rem">
+        <h3>Education and activities</h3>
+        <p class="meta">B.Tech CSE (AI &amp; ML), Dronacharya College of Engineering, Gurgaon, 2022 to 2026</p>
+        <ul>
+          <li>Sports Excellence Award (Volleyball) and Captain of the college volleyball team.</li>
+          <li>NSS and JNU volunteer.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>I'm available for AI/ML Engineer and Software Developer roles, and for freelance projects.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:gurjarkamal38@gmail.com">gurjarkamal38@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/kamalgurjar">LinkedIn</a>
+        <a class="btn" href="https://github.com/kamal1-hub">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>Kamal Gurjar, Gurgaon, Haryana</footer>
+</div>
+</body>
+</html>
